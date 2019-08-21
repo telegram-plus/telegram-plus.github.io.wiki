@@ -16,8 +16,8 @@ api.yourdoman.com        api.telegram.org
 CloudFlare Page Rules
 
 ```
-# *.web.tg.dnset.com/*
+# *.web.yourdoman.com/*
 SSL: Flexible, Cache Level: Bypass
-# api.tg.dnset.com/*
+# api.yourdoman.com/*
 SSL: Full, Cache Level: Bypass
 ```
